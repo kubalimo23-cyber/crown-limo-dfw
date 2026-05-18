@@ -1,0 +1,58 @@
+/* App specific styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #06060A;
+  color: #F8F6F2;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8A45A;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E8C87A;
+}
+
+/* Selection color */
+::selection {
+  background-color: #C8A45A;
+  color: #06060A;
+}
+
+/* Smooth transitions */
+button, a {
+  transition: all 0.3s ease;
+}
+
+/* Focus states for accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #C8A45A;
+  outline-offset: 2px;
+}
+
+/* Form inputs */
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #88889A;
+}
